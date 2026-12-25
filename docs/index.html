@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHIM Client – Minecraft launcher for Windows</title>
+<meta name="description" content="Download CHIM Client, a free Minecraft Java launcher for Windows.">
+<meta property="og:title" content="CHIM Client">
+<meta property="og:description" content="A free Minecraft Java launcher for Windows.">
+<meta property="og:image" content="https://chimtix.github.io/chim-client/launcher.jpg">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: Inter; font-weight: 400; src: url(inter-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Inter; font-weight: 600; src: url(inter-latin-600-normal.woff2) format("woff2"); font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; background: #07090a; color: #ececf1; font: 400 17px/1.55 Inter, "Segoe UI", system-ui, sans-serif; overflow-x: hidden; }
+main { min-height: 100vh; display: grid; grid-template-columns: minmax(340px, 460px) minmax(0, 1fr); gap: 64px; align-items: center; padding: 48px 0 48px max(32px, calc((100vw - 1360px) / 2)); }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 600; }
+.brand svg { width: 36px; height: 36px; }
+h1 { margin: 40px 0 16px; font-size: clamp(38px, 4.2vw, 56px); line-height: 1.06; font-weight: 600; letter-spacing: -.03em; text-wrap: balance; }
+p { color: #a8acb6; }
+.download { display: inline-flex; align-items: center; gap: 12px; margin: 32px 0 14px; padding: 17px 28px; border-radius: 12px; background: #5eead4; color: #04201b; font-weight: 600; font-size: 18px; text-decoration: none; transition: background .15s; }
+.download:hover { background: #8ff3e3; }
+.download:focus-visible, summary:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.small { font-size: 14px; color: #8d929d; }
+details { margin-top: 32px; padding-top: 20px; border-top: 1px solid #22272a; font-size: 15px; }
+summary { cursor: pointer; border-radius: 4px; }
+details p { margin-top: 10px; }
+details b { color: #ececf1; font-weight: 600; }
+.legal { margin-top: 32px; }
+.shot { display: block; width: 1100px; max-width: none; height: auto; border: 1px solid #22272a; border-radius: 14px; }
+@media (max-width: 900px) {
+  main { grid-template-columns: minmax(0, 1fr); gap: 40px; padding: 28px 20px 40px; align-content: start; }
+  h1 { margin-top: 32px; }
+  .shot { width: 100%; border-radius: 10px; }
+}
+@media (max-width: 480px) { .download { display: flex; justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { .download { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <div class="brand">
+      <svg viewBox="0 0 100 100" fill="none" stroke-width="9" stroke-linecap="round" aria-hidden="true"><path stroke="#fff" d="M55 33 A24 24 0 1 0 55 67"/><path stroke="#5eead4" d="M83 33 A24 24 0 1 0 83 67"/></svg>
+      CHIM Client
+    </div>
+    <h1>Minecraft, set up the way you like it.</h1>
+    <p>A free launcher for Minecraft: Java Edition. Install mods in one click, recolour any item and switch accounts without leaving the game.</p>
+    <a class="download" href="https://github.com/chimtix/chim-client/releases/latest/download/CHIM-Client-Setup.exe">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>
+      Download for Windows
+    </a>
+    <p class="small">Always the newest version, about 120 MB. You need a Microsoft account that owns Minecraft.</p>
+    <details>
+      <summary>Windows shows a warning?</summary>
+      <p>The installer is not signed, so Windows may say “Windows protected your PC”. Click <b>More info</b>, then <b>Run anyway</b>.</p>
+    </details>
+    <p class="small legal">Not affiliated with Mojang or Microsoft.</p>
+  </div>
+  <img class="shot" src="launcher.jpg" width="1320" height="840" alt="CHIM Client showing the item colours page with a blue End Crystal and a pink Diamond Sword">
+</main>
+</body>
+</html>
